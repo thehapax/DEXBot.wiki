@@ -1,4 +1,3 @@
-# Guidelines for new contributors to DexBot Code Base. 
 
 ## Introduction
 
