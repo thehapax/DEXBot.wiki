@@ -58,4 +58,6 @@ Coding guidelines in general:
 * Please contact the project manager and developers first if you wish to use new libraries or packages that are newer than the current project implementations. 
 * Use setuptools, setup.py and requirements.txt accordingly for new package additions
 
+## Git Workflow
 
+see https://github.com/thehapax/DEXBot/wiki/Git-Workflow
