@@ -49,10 +49,13 @@ Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0
 * Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
 * ``` anything else from joelva ?? ```
 
-If you wish to use an IDE, we recommend PyCharm. In general: 
+If you wish to use an IDE, we recommend PyCharm. There are also many PEP-8 standard code verifiers should wish to use a different IDE. 
+
+Coding guidelines in general: 
 
 * Keep it simple. Try to think about development for future maintenance. 
 * Write unit tests where necessary 
 * Please contact the project manager and developers first if you wish to use new libraries or packages that are newer than the current project implementations. 
+* Use setuptools, setup.py and requirements.txt accordingly for new package additions
 
 
