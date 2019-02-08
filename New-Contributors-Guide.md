@@ -45,7 +45,7 @@ Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0
 If you wish to use an IDE, we recommend PyCharm. In general: 
 
 * Keep it simple. Try to think about development for future maintenance. 
-* Write unit tests  
+* Write unit tests where necessary 
 * Please contact the project manager and developers first if you wish to use new libraries or packages that are newer than the current project implementations. 
 
 https://github.com/Codaone/DEXBot/projects/
