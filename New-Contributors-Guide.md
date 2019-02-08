@@ -29,7 +29,7 @@ The General process is as follows : sprint -> review & merge -> release
 * Build Releases are on an as needed basis and will be announced by the project manager. We currently estimate that builds to be released on a bi-weekly basis. 
 * Release Candidates sits 1-2 weeks for evaluation by the public before release
 * Bugs are always worked before enhancements
-* Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123```
+* Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123-fix-gui-button``` which would refer to issue 123.
 * We pay **bounties** for issues that have not been claimed. If you fix this issue according to these guidelines and your PR is accepted you will earn ```<< bitUSD or bitCNY >> ??? ```
 * If you are new, please review the issues have been tagged 'Good First Issue'
 * To claim an issue, simple leave a comment with the request to work on it and your hours estimate. Alternatively, contact the project manager on telegram
@@ -46,8 +46,7 @@ An example can be found [here] (https://github.com/Codaone/DEXBot/projects/5)
 
 Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
 
-* Lines do not need to be strictly 80 characters
-* << look up notes from joelva - todo >>
+* Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
 * 
 
 If you wish to use an IDE, we recommend PyCharm. In general: 
