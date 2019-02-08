@@ -47,7 +47,7 @@ An example can be found here (https://github.com/Codaone/DEXBot/projects/5)
 Our style guidelines is based off of the PEP-8 Standard https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
 
 * Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
-* ``` anything else from joelva ?? ```
+* make generally readable code, e.g. avoid using short one letter variables and instead use something more descriptive.
 
 If you wish to use an IDE, we recommend PyCharm. There are also many PEP-8 standard code verifiers should wish to use a different IDE. 
 
