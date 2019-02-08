@@ -26,8 +26,16 @@ This project cycle, is from January 1, 2019 - June 30, 2019. The roadmap for thi
 
 The General process is as follows : sprint -> review & merge -> release
 
-Build Releases are on an as needed basis and will be announced by the project manager. 
-We currently estimate builds to be released on a bi-weekly basis. 
+* Build Releases are on an as needed basis and will be announced by the project manager. We currently estimate that builds to be released on a bi-weekly basis. 
+* Release Candidates sits 1-2 weeks for evaluation by the public before release
+* Bugs are always worked before enhancements
+* Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123```
+* We pay **bounties** for issues that have not been claimed. If you fix this issue according to these guidelines and your PR is accepted you will earn ```<< bitUSD or bitCNY >> ??? ```
+* If you are new, please review the issues have been tagged 'Good First Issue'
+* To claim an issue, simple leave a comment with the request to work on it and your hours estimate. Alternatively, contact the project manager on telegram
+* If an issue is already claimed (assigned), do not attempt to claim it. Issues claimed by outside developers will have no assigned dev, but have the developers name in brackets.
+Do not claim an issue if you will be unable to complete it by the date indicated on the Milestone name. 
+If an issue missed the intended milestone completion, be sure to make a comment on your progress including the reason for the delay. The issue is pushed to the next milestone. Failing to comment or complete the issue once more will result in release of the assigned issue.
 
 Here are a list of the ongoing [projects and bug sprints](https://github.com/Codaone/DEXBot/projects/) 
 
@@ -39,7 +47,7 @@ An example can be found [here] (https://github.com/Codaone/DEXBot/projects/5)
 Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
 
 * Lines do not need to strictly 80 characters
-* << joelva?>>
+* << look up notes from joelva - todo >>
 * 
 
 If you wish to use an IDE, we recommend PyCharm. In general: 
