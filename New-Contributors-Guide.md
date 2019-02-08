@@ -7,7 +7,7 @@ For general information about Dexbot please visit the [Website](https://dexbot.i
 
 If you would like to get involved you can join us in the Telegram [Dexbot Chat Room](https://t.me/DEXBOTbts) and for new contributors, where you can ask questions and get help. 
 
-Information about the Worker Proposal funding this project can be found here
+Information about the Worker Proposal 2 that is funding this project can be found  [here](https://www.dexbot.info/2018/12/12/cabinet-multisig-dexbot-wp2/)
 
 Key project members are:
 * Project Manager: @Permie
@@ -24,11 +24,29 @@ This Code of Conduct is adapted from Bitshares-UI and the Contributor Covenant, 
 
 This project cycle, is from January 1, 2019 - June 30, 2019. The roadmap for this cycle can be viewed in the Dexbot [Workflow](https://docs.google.com/spreadsheets/d/1s6M1QYTLV_4oCswPGiHSHKsnwM6N4bDMn_mEA6aPG2Y/edit#gid=614252671) spreadhseet.
 
-General process is as follows : sprint -> review & merge -> release
+The General process is as follows : sprint -> review & merge -> release
 
-Build Releases are on an as needed basis and will be announced by the project manager. We estimate this to be once every other week. 
+Build Releases are on an as needed basis and will be announced by the project manager. 
+We currently estimate builds to be released on a bi-weekly basis. 
+
+Here are a list of the ongoing [projects and bug sprints](https://github.com/Codaone/DEXBot/projects/) 
 
 ### Bug fix sprint 
-example https://github.com/Codaone/DEXBot/projects/5
+An example can be found [here] (https://github.com/Codaone/DEXBot/projects/5)
 
 ## Coding style guideline
+
+Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
+
+* Lines do not need to strictly 80 characters
+* << joelva?>>
+* 
+
+If you wish to use an IDE, we recommend PyCharm. In general: 
+
+* Keep it simple. Try to think about development for future maintenance. 
+* Write unit tests  
+* Please contact the project manager and developers first if you wish to use new libraries or packages that are newer than the current project implementations. 
+
+https://github.com/Codaone/DEXBot/projects/
+
