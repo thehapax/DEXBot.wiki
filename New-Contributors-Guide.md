@@ -10,9 +10,9 @@ If you would like to get involved you can join us in the Telegram [Dexbot Chat R
 Information about the Worker Proposal 2 that is funding this project can be found  [here](https://www.dexbot.info/2018/12/12/cabinet-multisig-dexbot-wp2/)
 
 Key project members are:
-* Project Manager: @Permie
-* Lead Developer: @Octomatic
-* Supporting Developer: @vvk
+* Project Manager: @permie
+* Lead Developer: @octomatic
+* Supporting Developer: @vvk123
 * Build Maintainer: @joelva
 * Quality Assurance : [ Role is open ]
 
