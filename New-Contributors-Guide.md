@@ -30,7 +30,7 @@ The General process is as follows : sprint -> review & merge -> release
 * Release Candidates sits 1-2 weeks for evaluation by the public before release
 * Bugs are always worked before enhancements
 * Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123-fix-gui-button``` which would refer to issue 123.
-* We pay **bounties** for issues that have not been claimed. If you fix this issue according to these guidelines and your PR is accepted you will earn ```<< bitUSD or bitCNY >> ??? ```
+* We pay **bounties** for issues that have not been claimed. If you fix this issue according to these guidelines and your PR is accepted you will earn ```<< bitUSD or bitCNY >> ??? help, permie please  ```
 * If you are new, please review the issues have been tagged 'Good First Issue'
 * To claim an issue, simple leave a comment with the request to work on it and your hours estimate. Alternatively, contact the project manager on telegram
 * If an issue is already claimed (assigned), do not attempt to claim it. Issues claimed by outside developers will have no assigned dev, but have the developers name in brackets.
@@ -49,7 +49,7 @@ Our style guidelines is based off of the PEP-8 Standard https://www.python.org/d
 * Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
 * make generally readable code, e.g. avoid using short one letter variables and instead use something more descriptive.
 
-If you wish to use an IDE, we recommend PyCharm. There are also many PEP-8 standard code verifiers should wish to use a different IDE. 
+If you wish to use an IDE, we recommend PyCharm. There are also many PEP-8 standard code verifiers should you wish to use a different IDE. 
 
 Coding guidelines in general: 
 
