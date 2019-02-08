@@ -46,7 +46,7 @@ An example can be found [here] (https://github.com/Codaone/DEXBot/projects/5)
 
 Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
 
-* Lines do not need to strictly 80 characters
+* Lines do not need to be strictly 80 characters
 * << look up notes from joelva - todo >>
 * 
 
