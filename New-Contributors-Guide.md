@@ -44,7 +44,7 @@ An example can be found here (https://github.com/Codaone/DEXBot/projects/5)
 
 ## Coding style guideline
 
-Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
+Our style guidelines is based off of the PEP-8 Standard https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
 
 * Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
 * ``` anything else from joelva ?? ```
