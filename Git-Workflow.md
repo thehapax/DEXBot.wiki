@@ -1,4 +1,4 @@
-I suggest the following practices to manage own and others' versions of the code. Git is oddly confusing to many, but it's incredibly popular and flexible - and absolutely worth learning. Git has shorthand commands, and I will try to avoid them as they can cause even more confusion if you don't understand the separate stages which they combine.
+We suggest the following practices to manage own and others' versions of the code. Git is oddly confusing to many, but it's incredibly popular and flexible - and absolutely worth learning. Git has shorthand commands, and I will try to avoid them as they can cause even more confusion if you don't understand the separate stages which they combine.
 
 > I won't tell you to open a terminal every time it is needed. Where I put stuff in between tags like this: `< stuff >`, don't copy what I wrote but substitute it (and the tags) with your personal content.
 
