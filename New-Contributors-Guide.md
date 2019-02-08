@@ -40,14 +40,14 @@ If an issue missed the intended milestone completion, be sure to make a comment 
 Here are a list of the ongoing [projects and bug sprints](https://github.com/Codaone/DEXBot/projects/) 
 
 ### Bug fix sprint 
-An example can be found [here] (https://github.com/Codaone/DEXBot/projects/5)
+An example can be found here (https://github.com/Codaone/DEXBot/projects/5)
 
 ## Coding style guideline
 
 Our style guidelines is based off of PEP-8 https://www.python.org/dev/peps/pep-0008/ with a few exceptions:
 
 * Lines do not need to be strictly 80 characters, up to 120 characters accepted. 
-* 
+* ``` anything else from joelva ?? ```
 
 If you wish to use an IDE, we recommend PyCharm. In general: 
 
