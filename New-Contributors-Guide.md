@@ -56,5 +56,4 @@ If you wish to use an IDE, we recommend PyCharm. In general:
 * Write unit tests where necessary 
 * Please contact the project manager and developers first if you wish to use new libraries or packages that are newer than the current project implementations. 
 
-https://github.com/Codaone/DEXBot/projects/
 
