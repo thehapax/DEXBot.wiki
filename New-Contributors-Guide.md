@@ -9,12 +9,12 @@ If you would like to get involved you can join us in the Telegram [Dexbot Chat R
 
 Information about the Worker Proposal funding this project can be found here
 
+Key project members are:
 * Project Manager: @Permie
 * Lead Developer: @Octomatic
 * Supporting Developer: @vvk
 * Build Maintainer: @joelva
 * Quality Assurance : [ Role is open ]
-
 
 ## Contributor Covenant Code of Conduct
 Please see https://github.com/bitshares/bitshares-ui/blob/develop/CODE_OF_CONDUCT.md
@@ -22,5 +22,13 @@ This Code of Conduct is adapted from Bitshares-UI and the Contributor Covenant, 
 
 ## Development Process
 
+This project cycle, is from January 1, 2019 - June 30, 2019. The roadmap for this cycle can be viewed in the Dexbot [Workflow](https://docs.google.com/spreadsheets/d/1s6M1QYTLV_4oCswPGiHSHKsnwM6N4bDMn_mEA6aPG2Y/edit#gid=614252671) spreadhseet.
+
+General process is as follows : sprint -> review & merge -> release
+
+Build Releases are on an as needed basis and will be announced by the project manager. We estimate this to be once every other week. 
+
+### Bug fix sprint 
+example https://github.com/Codaone/DEXBot/projects/5
 
 ## Coding style guideline
