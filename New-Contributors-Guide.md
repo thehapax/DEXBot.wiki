@@ -58,6 +58,13 @@ Coding guidelines in general:
 * Please contact the project manager and developers first if you wish to use new libraries or packages that are newer than the current project implementations. 
 * Use setuptools, setup.py and requirements.txt accordingly for new package additions
 
+## Build environments
+
+We strongly encourage the use of virtualenv for your local development environment. For more about how to use virtualenv with python 3.6 please see
+
+* https://docs.python.org/3.6/tutorial/venv.html
+
+
 ## Git Workflow
 
 see https://github.com/thehapax/DEXBot/wiki/Git-Workflow
